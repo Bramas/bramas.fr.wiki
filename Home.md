@@ -1,0 +1,1 @@
+http://dblp.org/search/publ/api?q=author:quentin%20bramas&format=jsonp
